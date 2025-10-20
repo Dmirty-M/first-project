@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Название компании - Главная страница</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Шапка */
+        header {
+            background-color: #2c3e50;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .logo img {
+            height: 40px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        /* Основной контент */
+        main {
+            margin-top: 80px;
+        }
+
+        section {
+            padding: 4rem 2rem;
+        }
+
+        /* О компании */
+        .about {
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+
+        .about-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about h2 {
+            margin-bottom: 2rem;
+            color: #2c3e50;
+        }
+
+        /* Карточки */
+        .cards-section {
+            background-color: white;
+        }
+
+        .cards-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .cards-section h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #2c3e50;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+
+        /* Контакты */
+        .contacts {
+            background-color: #34495e;
+            color: white;
+        }
+
+        .contacts-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .contacts h2 {
+            margin-bottom: 2rem;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            text-align: center;
+        }
+
+        .contact-item h4 {
+            margin-bottom: 0.5rem;
+            color: #3498db;
+        }
+
+        /* Футер */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .footer-logo {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .footer-contacts p {
+            margin-bottom: 0.5rem;
+        }
+
+        .copyright {
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid #34495e;
+            color: #bdc3c7;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav ul {
+                gap: 1rem;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo">
+                <!-- Замените на ваш логотип -->
+                <span>ЛОГОТИП</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#about">О компании</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- О компании -->
+        <section id="about" class="about">
+            <div class="about-container">
+                <h2>О нашей компании</h2>
+                <p>Мы - современная компания, специализирующаяся на предоставлении высококачественных услуг для наших клиентов. Наша команда профессионалов работает над тем, чтобы обеспечить наилучшие решения для вашего бизнеса.</p>
+                <p>С момента основания мы стремимся к инновациям и постоянному совершенствованию, чтобы соответствовать самым высоким стандартам качества.</p>
+            </div>
+        </section>
+
+        <!-- Карточки услуг -->
+        <section id="services" class="cards-section">
+            <div class="cards-container">
+                <h2>Наши услуги</h2>
+                <div class="cards-grid">
+                    <!-- Первый ряд -->
+                    <div class="card">
+                        <h3>Веб-разработка</h3>
+                        <p>Создание современных и функциональных веб-сайтов и приложений</p>
+                    </div>
+                    <div class="card">
+                        <h3>Дизайн</h3>
+                        <p>Разработка уникального дизайна для вашего бренда и продуктов</p>
+                    </div>
+                    <div class="card">
+                        <h3>Маркетинг</h3>
+                        <p>Эффективные стратегии продвижения вашего бизнеса</p>
+                    </div>
+
+                    <!-- Второй ряд -->
+                    <div class="card">
+                        <h3>Консалтинг</h3>
+                        <p>Профессиональные консультации по развитию бизнеса</p>
+                    </div>
+                    <div class="card">
+                        <h3>Поддержка</h3>
+                        <p>Круглосуточная техническая поддержка и обслуживание</p>
+                    </div>
+                    <div class="card">
+                        <h3>Аналитика</h3>
+                        <p>Глубокий анализ данных для принятия верных решений</p>
+                    </div>
+
+                    <!-- Третий ряд -->
+                    <div class="card">
+                        <h3>SEO</h3>
+                        <p>Оптимизация для поисковых систем и увеличение трафика</p>
+                    </div>
+                    <div class="card">
+                        <h3>SMM</h3>
+                        <p>Продвижение в социальных сетях и работа с аудиторией</p>
+                    </div>
+                    <div class="card">
+                        <h3>Брендинг</h3>
+                        <p>Создание сильного и узнаваемого бренда</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section id="contacts" class="contacts">
+            <div class="contacts-container">
+                <h2>Контакты</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Телефон</h4>
+                        <p>+7 (999) 123-45-67</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <p>info@company.ru</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Адрес</h4>
+                        <p>г. Москва, ул. Примерная, д. 123</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Часы работы</h4>
+                        <p>Пн-Пт: 9:00-18:00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span>ЛОГОТИП</span>
+                </div>
+                <div class="footer-contacts">
+                    <p>Телефон: +7 (999) 123-45-67</p>
+                    <p>Email: info@company.ru</p>
+                    <p>Адрес: г. Москва, ул. Примерная, д. 123</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Название компании. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
